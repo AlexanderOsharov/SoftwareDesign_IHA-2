@@ -36,7 +36,7 @@ appsettings.Development.json
 
 # Documentation and reports
 *.docx
-*.pdf
+#*.pdf
 *.md.bak
 reports/
 docs/
