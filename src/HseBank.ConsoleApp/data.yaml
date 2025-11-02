@@ -1,0 +1,227 @@
+﻿Accounts:
+- Id: dd06a0cf-a000-4c47-91e5-fe9759afeb12
+  Name: Эля
+  InitialBalance: 0
+  Balance: 45000
+- Id: 110bd981-6759-4bf3-a7ba-3436e07e685f
+  Name: Сберегательный счет
+  InitialBalance: 50000
+  Balance: 119500
+- Id: 2cd36466-41f7-41f7-ad08-2f813fa6bafb
+  Name: Вишнёва Карина
+  InitialBalance: 0
+  Balance: 500
+- Id: 18bef4eb-22e5-4744-bb6d-d6e90eac6dc6
+  Name: Александр Ошаров
+  InitialBalance: 9999999999999
+  Balance: 10000005184499
+- Id: c6df367f-a87f-43fc-a095-35260b4d6bb9
+  Name: Позняк Ксения
+  InitialBalance: 0
+  Balance: 500000
+- Id: 432ca939-d140-451f-8518-0d3835c81694
+  Name: Зуброва Александра
+  InitialBalance: 500000
+  Balance: 515000
+- Id: c5fbfa97-f173-4a96-a3e5-8b486c146453
+  Name: Основной счет
+  InitialBalance: 10000
+  Balance: 10000
+- Id: 19655bac-41cf-41b5-a8bf-b8af3f90e54a
+  Name: Полякова Надежда
+  InitialBalance: 0.25
+  Balance: 25000.25
+Categories:
+- Id: 648ff3be-6c4c-4320-bea7-8d09d83454c0
+  Type: Expense
+  Name: Театр
+- Id: c5b78f52-e7e6-4213-b9d0-e9fa3ff06d64
+  Type: Expense
+  Name: Любовница
+- Id: 766c4ee2-9659-4cac-8568-7b6eda4de843
+  Type: Income
+  Name: Зарплата
+- Id: 7e32d352-9ce9-4b25-acd4-7191e1a1a395
+  Type: Expense
+  Name: Жена
+- Id: 4819f864-5f97-4a52-93f1-133fcfb4f4f6
+  Type: Expense
+  Name: Девушка
+- Id: 526ce343-54fc-41f9-914c-3f34e84f3701
+  Type: Expense
+  Name: Кафе
+- Id: 6b74df30-ad7c-4def-a36c-3741a5b0a8e4
+  Type: Income
+  Name: Кэшбэк
+- Id: cd3a5ca0-318b-45a6-88c1-d9e5ff34bf12
+  Type: Income
+  Name: Муж
+- Id: 54fa8c1a-a473-4927-b66b-21ba154af73c
+  Type: Expense
+  Name: Киношка
+- Id: 7005dd17-602e-4314-8907-7b24054a4fd8
+  Type: Income
+  Name: Парень
+- Id: a5bdffab-9ffa-446c-9d7e-84d607bea239
+  Type: Expense
+  Name: Продукты
+- Id: ad6ef1c0-c840-43b8-b2f7-600ee95b894b
+  Type: Income
+  Name: Женатый тюлень
+- Id: a46d6ff4-4370-4b1e-820e-f7d7ab58acf8
+  Type: Income
+  Name: Стартап
+- Id: 3edfc0d8-8d48-4533-87f6-e586fc3bf457
+  Type: Expense
+  Name: Корм
+- Id: 06533a48-d8d2-4c98-8b2b-6a16d77af009
+  Type: Expense
+  Name: Транспорт
+Operations:
+- Id: 85907c7d-dbb7-4319-a740-1176da0566d6
+  Type: Income
+  BankAccountId: 19655bac-41cf-41b5-a8bf-b8af3f90e54a
+  Amount: 25000
+  Date: 2025-10-01T00:00:00.0000000
+  Description: На заварку
+  CategoryId: ad6ef1c0-c840-43b8-b2f7-600ee95b894b
+- Id: ad33092a-b6bd-4f03-a688-8a97f61e136e
+  Type: Expense
+  BankAccountId: dd06a0cf-a000-4c47-91e5-fe9759afeb12
+  Amount: 5000
+  Date: 2025-10-02T00:00:00.0000000
+  Description: ROYAL CANIN
+  CategoryId: 3edfc0d8-8d48-4533-87f6-e586fc3bf457
+- Id: 2421202a-fd35-4cc0-ba6e-62002946e115
+  Type: Expense
+  BankAccountId: 18bef4eb-22e5-4744-bb6d-d6e90eac6dc6
+  Amount: 500
+  Date: 2025-10-01T00:00:00.0000000
+  Description: На лечебные травы
+  CategoryId: 4819f864-5f97-4a52-93f1-133fcfb4f4f6
+- Id: b9714afe-6ae3-4dd9-9d54-f81cf2a232f1
+  Type: Expense
+  BankAccountId: 18bef4eb-22e5-4744-bb6d-d6e90eac6dc6
+  Amount: 15000
+  Date: 2025-10-01T00:00:00.0000000
+  Description: На ноготочки
+  CategoryId: c5b78f52-e7e6-4213-b9d0-e9fa3ff06d64
+- Id: 2e74d3ce-308b-41b6-aa65-3628cfde8725
+  Type: Expense
+  BankAccountId: 110bd981-6759-4bf3-a7ba-3436e07e685f
+  Amount: 3500
+  Date: 2025-11-01T04:09:22.2652457+03:00
+  Description: Обед в кафе
+  CategoryId: 526ce343-54fc-41f9-914c-3f34e84f3701
+- Id: 86ed97e1-75a9-4f77-9998-c0d19e558a07
+  Type: Expense
+  BankAccountId: 18bef4eb-22e5-4744-bb6d-d6e90eac6dc6
+  Amount: 10000
+  Date: 2025-10-02T00:00:00.0000000
+  Description: Горбатыч
+  CategoryId: 54fa8c1a-a473-4927-b66b-21ba154af73c
+- Id: a06636a1-1bb6-4fd3-8516-a1ff4b673a42
+  Type: Income
+  BankAccountId: 2cd36466-41f7-41f7-ad08-2f813fa6bafb
+  Amount: 500
+  Date: 2025-10-01T00:00:00.0000000
+  Description: На лечебные травы
+  CategoryId: 7005dd17-602e-4314-8907-7b24054a4fd8
+- Id: 5a434373-0cef-4f84-9979-782d74392770
+  Type: Income
+  BankAccountId: 432ca939-d140-451f-8518-0d3835c81694
+  Amount: 15000
+  Date: 2025-10-01T00:00:00.0000000
+  Description: На ноготочки
+  CategoryId: ad6ef1c0-c840-43b8-b2f7-600ee95b894b
+- Id: 935d8cb6-7ad8-4875-8c46-74ca0de7b7a1
+  Type: Income
+  BankAccountId: 18bef4eb-22e5-4744-bb6d-d6e90eac6dc6
+  Amount: 200000
+  Date: 2025-10-01T00:00:00.0000000
+  Description: Домашняя утварь
+  CategoryId: 6b74df30-ad7c-4def-a36c-3741a5b0a8e4
+- Id: 6e5976da-7d7b-427d-8b73-3f1a0d841ad8
+  Type: Expense
+  BankAccountId: 18bef4eb-22e5-4744-bb6d-d6e90eac6dc6
+  Amount: 100000
+  Date: 2025-10-01T00:00:00.0000000
+  Description: Вкусняшки на неделю
+  CategoryId: a5bdffab-9ffa-446c-9d7e-84d607bea239
+- Id: 9dfdd1cc-166b-4adc-ba3b-96444e91ea07
+  Type: Expense
+  BankAccountId: 18bef4eb-22e5-4744-bb6d-d6e90eac6dc6
+  Amount: 500000
+  Date: 2025-10-01T00:00:00.0000000
+  Description: На кофе :)
+  CategoryId: 7e32d352-9ce9-4b25-acd4-7191e1a1a395
+- Id: f673d098-0a45-45ec-b1a9-f1855cb3674a
+  Type: Income
+  BankAccountId: dd06a0cf-a000-4c47-91e5-fe9759afeb12
+  Amount: 50000
+  Date: 2025-10-03T00:00:00.0000000
+  Description: На пропитание
+  CategoryId: 
+- Id: 5ec2fc37-efe0-4770-a925-57608504490d
+  Type: Expense
+  BankAccountId: 18bef4eb-22e5-4744-bb6d-d6e90eac6dc6
+  Amount: 25000
+  Date: 2025-10-01T00:00:00.0000000
+  Description: На заварку
+  CategoryId: c5b78f52-e7e6-4213-b9d0-e9fa3ff06d64
+- Id: a8b2fc4d-011e-4c90-a436-56cb3f4ea2db
+  Type: Expense
+  BankAccountId: 18bef4eb-22e5-4744-bb6d-d6e90eac6dc6
+  Amount: 115000
+  Date: 2025-10-02T00:00:00.0000000
+  Description: Для хорошего настроения
+  CategoryId: a5bdffab-9ffa-446c-9d7e-84d607bea239
+- Id: 72c42138-3586-4ba7-8677-49935482503a
+  Type: Expense
+  BankAccountId: 18bef4eb-22e5-4744-bb6d-d6e90eac6dc6
+  Amount: 200000
+  Date: 2025-10-01T00:00:00.0000000
+  Description: Щелкунчик
+  CategoryId: 648ff3be-6c4c-4320-bea7-8d09d83454c0
+- Id: e966936d-2de6-41a7-af22-397f62bfc9eb
+  Type: Expense
+  BankAccountId: 18bef4eb-22e5-4744-bb6d-d6e90eac6dc6
+  Amount: 50000
+  Date: 2025-10-03T00:00:00.0000000
+  Description: На пропитание
+  CategoryId: 
+- Id: f3993773-5192-4dba-aacb-9c47a6fc8731
+  Type: Expense
+  BankAccountId: 110bd981-6759-4bf3-a7ba-3436e07e685f
+  Amount: 12000
+  Date: 2025-10-22T04:09:22.2649221+03:00
+  Description: Покупка продуктов
+  CategoryId: a5bdffab-9ffa-446c-9d7e-84d607bea239
+- Id: 50d8d9b3-3ea1-418f-93ed-3245cbb538dd
+  Type: Income
+  BankAccountId: c6df367f-a87f-43fc-a095-35260b4d6bb9
+  Amount: 500000
+  Date: 2025-10-01T00:00:00.0000000
+  Description: На кофе :)
+  CategoryId: cd3a5ca0-318b-45a6-88c1-d9e5ff34bf12
+- Id: c45ca0c9-fae3-48b2-8129-b82aeba8144f
+  Type: Income
+  BankAccountId: 18bef4eb-22e5-4744-bb6d-d6e90eac6dc6
+  Amount: 5000000
+  Date: 2025-10-01T00:00:00.0000000
+  Description: Аванс
+  CategoryId: 766c4ee2-9659-4cac-8568-7b6eda4de843
+- Id: cbf75653-1fd9-413c-a3c6-089fad66073d
+  Type: Income
+  BankAccountId: 18bef4eb-22e5-4744-bb6d-d6e90eac6dc6
+  Amount: 1000000
+  Date: 2025-10-01T00:00:00.0000000
+  Description: Сэр, первый заработок Natasha!
+  CategoryId: a46d6ff4-4370-4b1e-820e-f7d7ab58acf8
+- Id: aa7ce20b-2996-460e-8ffa-c6e59060085e
+  Type: Income
+  BankAccountId: 110bd981-6759-4bf3-a7ba-3436e07e685f
+  Amount: 85000
+  Date: 2025-10-06T04:09:22.2459518+03:00
+  Description: Ежемесячная зарплата
+  CategoryId: 766c4ee2-9659-4cac-8568-7b6eda4de843

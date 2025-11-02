@@ -1,0 +1,46 @@
+# Build artifacts
+bin/
+obj/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Test coverage reports
+coverage/
+coveragereport/
+*.cobertura.xml
+*.opencover.xml
+*.html
+*.lcov
+
+# IDE files
+.vs/
+.vscode/
+*.sln.docstates
+*.idea/
+*.iml
+*.csproj.user
+*.userprefs
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# NuGet packages
+packages/
+
+# Local environment files
+appsettings.Development.json
+*.env
+
+# Documentation and reports (your custom requirement)
+*.docx
+*.pdf
+*.md.bak
+reports/
+docs/
+out/
+
+# .NET 9.0 specific
+*.dotnet/

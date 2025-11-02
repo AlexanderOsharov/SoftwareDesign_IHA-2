@@ -1,0 +1,320 @@
+﻿{
+  "accounts": [
+    {
+      "id": "dd06a0cf-a000-4c47-91e5-fe9759afeb12",
+      "name": "\u042D\u043B\u044F",
+      "initialBalance": 0,
+      "balance": 45000
+    },
+    {
+      "id": "110bd981-6759-4bf3-a7ba-3436e07e685f",
+      "name": "\u0421\u0431\u0435\u0440\u0435\u0433\u0430\u0442\u0435\u043B\u044C\u043D\u044B\u0439 \u0441\u0447\u0435\u0442",
+      "initialBalance": 50000,
+      "balance": 119500
+    },
+    {
+      "id": "2cd36466-41f7-41f7-ad08-2f813fa6bafb",
+      "name": "\u0412\u0438\u0448\u043D\u0451\u0432\u0430 \u041A\u0430\u0440\u0438\u043D\u0430",
+      "initialBalance": 0,
+      "balance": 500
+    },
+    {
+      "id": "18bef4eb-22e5-4744-bb6d-d6e90eac6dc6",
+      "name": "\u0410\u043B\u0435\u043A\u0441\u0430\u043D\u0434\u0440 \u041E\u0448\u0430\u0440\u043E\u0432",
+      "initialBalance": 9999999999999,
+      "balance": 10000005184499
+    },
+    {
+      "id": "c6df367f-a87f-43fc-a095-35260b4d6bb9",
+      "name": "\u041F\u043E\u0437\u043D\u044F\u043A \u041A\u0441\u0435\u043D\u0438\u044F",
+      "initialBalance": 0,
+      "balance": 500000
+    },
+    {
+      "id": "432ca939-d140-451f-8518-0d3835c81694",
+      "name": "\u0417\u0443\u0431\u0440\u043E\u0432\u0430 \u0410\u043B\u0435\u043A\u0441\u0430\u043D\u0434\u0440\u0430",
+      "initialBalance": 500000,
+      "balance": 515000
+    },
+    {
+      "id": "c5fbfa97-f173-4a96-a3e5-8b486c146453",
+      "name": "\u041E\u0441\u043D\u043E\u0432\u043D\u043E\u0439 \u0441\u0447\u0435\u0442",
+      "initialBalance": 10000,
+      "balance": 10000
+    },
+    {
+      "id": "19655bac-41cf-41b5-a8bf-b8af3f90e54a",
+      "name": "\u041F\u043E\u043B\u044F\u043A\u043E\u0432\u0430 \u041D\u0430\u0434\u0435\u0436\u0434\u0430",
+      "initialBalance": 0.25,
+      "balance": 25000.25
+    }
+  ],
+  "categories": [
+    {
+      "id": "648ff3be-6c4c-4320-bea7-8d09d83454c0",
+      "type": 1,
+      "name": "\u0422\u0435\u0430\u0442\u0440"
+    },
+    {
+      "id": "c5b78f52-e7e6-4213-b9d0-e9fa3ff06d64",
+      "type": 1,
+      "name": "\u041B\u044E\u0431\u043E\u0432\u043D\u0438\u0446\u0430"
+    },
+    {
+      "id": "766c4ee2-9659-4cac-8568-7b6eda4de843",
+      "type": 0,
+      "name": "\u0417\u0430\u0440\u043F\u043B\u0430\u0442\u0430"
+    },
+    {
+      "id": "7e32d352-9ce9-4b25-acd4-7191e1a1a395",
+      "type": 1,
+      "name": "\u0416\u0435\u043D\u0430"
+    },
+    {
+      "id": "4819f864-5f97-4a52-93f1-133fcfb4f4f6",
+      "type": 1,
+      "name": "\u0414\u0435\u0432\u0443\u0448\u043A\u0430"
+    },
+    {
+      "id": "526ce343-54fc-41f9-914c-3f34e84f3701",
+      "type": 1,
+      "name": "\u041A\u0430\u0444\u0435"
+    },
+    {
+      "id": "6b74df30-ad7c-4def-a36c-3741a5b0a8e4",
+      "type": 0,
+      "name": "\u041A\u044D\u0448\u0431\u044D\u043A"
+    },
+    {
+      "id": "cd3a5ca0-318b-45a6-88c1-d9e5ff34bf12",
+      "type": 0,
+      "name": "\u041C\u0443\u0436"
+    },
+    {
+      "id": "54fa8c1a-a473-4927-b66b-21ba154af73c",
+      "type": 1,
+      "name": "\u041A\u0438\u043D\u043E\u0448\u043A\u0430"
+    },
+    {
+      "id": "7005dd17-602e-4314-8907-7b24054a4fd8",
+      "type": 0,
+      "name": "\u041F\u0430\u0440\u0435\u043D\u044C"
+    },
+    {
+      "id": "a5bdffab-9ffa-446c-9d7e-84d607bea239",
+      "type": 1,
+      "name": "\u041F\u0440\u043E\u0434\u0443\u043A\u0442\u044B"
+    },
+    {
+      "id": "ad6ef1c0-c840-43b8-b2f7-600ee95b894b",
+      "type": 0,
+      "name": "\u0416\u0435\u043D\u0430\u0442\u044B\u0439 \u0442\u044E\u043B\u0435\u043D\u044C"
+    },
+    {
+      "id": "a46d6ff4-4370-4b1e-820e-f7d7ab58acf8",
+      "type": 0,
+      "name": "\u0421\u0442\u0430\u0440\u0442\u0430\u043F"
+    },
+    {
+      "id": "3edfc0d8-8d48-4533-87f6-e586fc3bf457",
+      "type": 1,
+      "name": "\u041A\u043E\u0440\u043C"
+    },
+    {
+      "id": "06533a48-d8d2-4c98-8b2b-6a16d77af009",
+      "type": 1,
+      "name": "\u0422\u0440\u0430\u043D\u0441\u043F\u043E\u0440\u0442"
+    }
+  ],
+  "operations": [
+    {
+      "id": "85907c7d-dbb7-4319-a740-1176da0566d6",
+      "type": 0,
+      "bankAccountId": "19655bac-41cf-41b5-a8bf-b8af3f90e54a",
+      "amount": 25000,
+      "date": "2025-10-01T00:00:00",
+      "description": "\u041D\u0430 \u0437\u0430\u0432\u0430\u0440\u043A\u0443",
+      "categoryId": "ad6ef1c0-c840-43b8-b2f7-600ee95b894b"
+    },
+    {
+      "id": "ad33092a-b6bd-4f03-a688-8a97f61e136e",
+      "type": 1,
+      "bankAccountId": "dd06a0cf-a000-4c47-91e5-fe9759afeb12",
+      "amount": 5000,
+      "date": "2025-10-02T00:00:00",
+      "description": "ROYAL CANIN",
+      "categoryId": "3edfc0d8-8d48-4533-87f6-e586fc3bf457"
+    },
+    {
+      "id": "2421202a-fd35-4cc0-ba6e-62002946e115",
+      "type": 1,
+      "bankAccountId": "18bef4eb-22e5-4744-bb6d-d6e90eac6dc6",
+      "amount": 500,
+      "date": "2025-10-01T00:00:00",
+      "description": "\u041D\u0430 \u043B\u0435\u0447\u0435\u0431\u043D\u044B\u0435 \u0442\u0440\u0430\u0432\u044B",
+      "categoryId": "4819f864-5f97-4a52-93f1-133fcfb4f4f6"
+    },
+    {
+      "id": "b9714afe-6ae3-4dd9-9d54-f81cf2a232f1",
+      "type": 1,
+      "bankAccountId": "18bef4eb-22e5-4744-bb6d-d6e90eac6dc6",
+      "amount": 15000,
+      "date": "2025-10-01T00:00:00",
+      "description": "\u041D\u0430 \u043D\u043E\u0433\u043E\u0442\u043E\u0447\u043A\u0438",
+      "categoryId": "c5b78f52-e7e6-4213-b9d0-e9fa3ff06d64"
+    },
+    {
+      "id": "2e74d3ce-308b-41b6-aa65-3628cfde8725",
+      "type": 1,
+      "bankAccountId": "110bd981-6759-4bf3-a7ba-3436e07e685f",
+      "amount": 3500,
+      "date": "2025-11-01T04:09:22.2652457+03:00",
+      "description": "\u041E\u0431\u0435\u0434 \u0432 \u043A\u0430\u0444\u0435",
+      "categoryId": "526ce343-54fc-41f9-914c-3f34e84f3701"
+    },
+    {
+      "id": "86ed97e1-75a9-4f77-9998-c0d19e558a07",
+      "type": 1,
+      "bankAccountId": "18bef4eb-22e5-4744-bb6d-d6e90eac6dc6",
+      "amount": 10000,
+      "date": "2025-10-02T00:00:00",
+      "description": "\u0413\u043E\u0440\u0431\u0430\u0442\u044B\u0447",
+      "categoryId": "54fa8c1a-a473-4927-b66b-21ba154af73c"
+    },
+    {
+      "id": "a06636a1-1bb6-4fd3-8516-a1ff4b673a42",
+      "type": 0,
+      "bankAccountId": "2cd36466-41f7-41f7-ad08-2f813fa6bafb",
+      "amount": 500,
+      "date": "2025-10-01T00:00:00",
+      "description": "\u041D\u0430 \u043B\u0435\u0447\u0435\u0431\u043D\u044B\u0435 \u0442\u0440\u0430\u0432\u044B",
+      "categoryId": "7005dd17-602e-4314-8907-7b24054a4fd8"
+    },
+    {
+      "id": "5a434373-0cef-4f84-9979-782d74392770",
+      "type": 0,
+      "bankAccountId": "432ca939-d140-451f-8518-0d3835c81694",
+      "amount": 15000,
+      "date": "2025-10-01T00:00:00",
+      "description": "\u041D\u0430 \u043D\u043E\u0433\u043E\u0442\u043E\u0447\u043A\u0438",
+      "categoryId": "ad6ef1c0-c840-43b8-b2f7-600ee95b894b"
+    },
+    {
+      "id": "935d8cb6-7ad8-4875-8c46-74ca0de7b7a1",
+      "type": 0,
+      "bankAccountId": "18bef4eb-22e5-4744-bb6d-d6e90eac6dc6",
+      "amount": 200000,
+      "date": "2025-10-01T00:00:00",
+      "description": "\u0414\u043E\u043C\u0430\u0448\u043D\u044F\u044F \u0443\u0442\u0432\u0430\u0440\u044C",
+      "categoryId": "6b74df30-ad7c-4def-a36c-3741a5b0a8e4"
+    },
+    {
+      "id": "6e5976da-7d7b-427d-8b73-3f1a0d841ad8",
+      "type": 1,
+      "bankAccountId": "18bef4eb-22e5-4744-bb6d-d6e90eac6dc6",
+      "amount": 100000,
+      "date": "2025-10-01T00:00:00",
+      "description": "\u0412\u043A\u0443\u0441\u043D\u044F\u0448\u043A\u0438 \u043D\u0430 \u043D\u0435\u0434\u0435\u043B\u044E",
+      "categoryId": "a5bdffab-9ffa-446c-9d7e-84d607bea239"
+    },
+    {
+      "id": "9dfdd1cc-166b-4adc-ba3b-96444e91ea07",
+      "type": 1,
+      "bankAccountId": "18bef4eb-22e5-4744-bb6d-d6e90eac6dc6",
+      "amount": 500000,
+      "date": "2025-10-01T00:00:00",
+      "description": "\u041D\u0430 \u043A\u043E\u0444\u0435 :)",
+      "categoryId": "7e32d352-9ce9-4b25-acd4-7191e1a1a395"
+    },
+    {
+      "id": "f673d098-0a45-45ec-b1a9-f1855cb3674a",
+      "type": 0,
+      "bankAccountId": "dd06a0cf-a000-4c47-91e5-fe9759afeb12",
+      "amount": 50000,
+      "date": "2025-10-03T00:00:00",
+      "description": "\u041D\u0430 \u043F\u0440\u043E\u043F\u0438\u0442\u0430\u043D\u0438\u0435",
+      "categoryId": null
+    },
+    {
+      "id": "5ec2fc37-efe0-4770-a925-57608504490d",
+      "type": 1,
+      "bankAccountId": "18bef4eb-22e5-4744-bb6d-d6e90eac6dc6",
+      "amount": 25000,
+      "date": "2025-10-01T00:00:00",
+      "description": "\u041D\u0430 \u0437\u0430\u0432\u0430\u0440\u043A\u0443",
+      "categoryId": "c5b78f52-e7e6-4213-b9d0-e9fa3ff06d64"
+    },
+    {
+      "id": "a8b2fc4d-011e-4c90-a436-56cb3f4ea2db",
+      "type": 1,
+      "bankAccountId": "18bef4eb-22e5-4744-bb6d-d6e90eac6dc6",
+      "amount": 115000,
+      "date": "2025-10-02T00:00:00",
+      "description": "\u0414\u043B\u044F \u0445\u043E\u0440\u043E\u0448\u0435\u0433\u043E \u043D\u0430\u0441\u0442\u0440\u043E\u0435\u043D\u0438\u044F",
+      "categoryId": "a5bdffab-9ffa-446c-9d7e-84d607bea239"
+    },
+    {
+      "id": "72c42138-3586-4ba7-8677-49935482503a",
+      "type": 1,
+      "bankAccountId": "18bef4eb-22e5-4744-bb6d-d6e90eac6dc6",
+      "amount": 200000,
+      "date": "2025-10-01T00:00:00",
+      "description": "\u0429\u0435\u043B\u043A\u0443\u043D\u0447\u0438\u043A",
+      "categoryId": "648ff3be-6c4c-4320-bea7-8d09d83454c0"
+    },
+    {
+      "id": "e966936d-2de6-41a7-af22-397f62bfc9eb",
+      "type": 1,
+      "bankAccountId": "18bef4eb-22e5-4744-bb6d-d6e90eac6dc6",
+      "amount": 50000,
+      "date": "2025-10-03T00:00:00",
+      "description": "\u041D\u0430 \u043F\u0440\u043E\u043F\u0438\u0442\u0430\u043D\u0438\u0435",
+      "categoryId": null
+    },
+    {
+      "id": "f3993773-5192-4dba-aacb-9c47a6fc8731",
+      "type": 1,
+      "bankAccountId": "110bd981-6759-4bf3-a7ba-3436e07e685f",
+      "amount": 12000,
+      "date": "2025-10-22T04:09:22.2649221+03:00",
+      "description": "\u041F\u043E\u043A\u0443\u043F\u043A\u0430 \u043F\u0440\u043E\u0434\u0443\u043A\u0442\u043E\u0432",
+      "categoryId": "a5bdffab-9ffa-446c-9d7e-84d607bea239"
+    },
+    {
+      "id": "50d8d9b3-3ea1-418f-93ed-3245cbb538dd",
+      "type": 0,
+      "bankAccountId": "c6df367f-a87f-43fc-a095-35260b4d6bb9",
+      "amount": 500000,
+      "date": "2025-10-01T00:00:00",
+      "description": "\u041D\u0430 \u043A\u043E\u0444\u0435 :)",
+      "categoryId": "cd3a5ca0-318b-45a6-88c1-d9e5ff34bf12"
+    },
+    {
+      "id": "c45ca0c9-fae3-48b2-8129-b82aeba8144f",
+      "type": 0,
+      "bankAccountId": "18bef4eb-22e5-4744-bb6d-d6e90eac6dc6",
+      "amount": 5000000,
+      "date": "2025-10-01T00:00:00",
+      "description": "\u0410\u0432\u0430\u043D\u0441",
+      "categoryId": "766c4ee2-9659-4cac-8568-7b6eda4de843"
+    },
+    {
+      "id": "cbf75653-1fd9-413c-a3c6-089fad66073d",
+      "type": 0,
+      "bankAccountId": "18bef4eb-22e5-4744-bb6d-d6e90eac6dc6",
+      "amount": 1000000,
+      "date": "2025-10-01T00:00:00",
+      "description": "\u0421\u044D\u0440, \u043F\u0435\u0440\u0432\u044B\u0439 \u0437\u0430\u0440\u0430\u0431\u043E\u0442\u043E\u043A Natasha!",
+      "categoryId": "a46d6ff4-4370-4b1e-820e-f7d7ab58acf8"
+    },
+    {
+      "id": "aa7ce20b-2996-460e-8ffa-c6e59060085e",
+      "type": 0,
+      "bankAccountId": "110bd981-6759-4bf3-a7ba-3436e07e685f",
+      "amount": 85000,
+      "date": "2025-10-06T04:09:22.2459518+03:00",
+      "description": "\u0415\u0436\u0435\u043C\u0435\u0441\u044F\u0447\u043D\u0430\u044F \u0437\u0430\u0440\u043F\u043B\u0430\u0442\u0430",
+      "categoryId": "766c4ee2-9659-4cac-8568-7b6eda4de843"
+    }
+  ]
+}
