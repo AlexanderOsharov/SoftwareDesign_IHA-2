@@ -34,7 +34,7 @@ packages/
 appsettings.Development.json
 *.env
 
-# Documentation and reports (your custom requirement)
+# Documentation and reports
 *.docx
 *.pdf
 *.md.bak
